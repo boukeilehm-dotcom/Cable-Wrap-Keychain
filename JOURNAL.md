@@ -6,7 +6,7 @@ created_at: "2026-12-29"
 total_time: "1h"
 ---
 
-# December 29, 2026: Made a 3D printed cable wrap keychain in Onshape with two lanes
+# December 29, 2026: Made a 3D printed cable wrap keychain in Onshape 
 <!-- fabricate:entry 8428 -->
 
 I modeled the cable wrap keychain in Onshape with a key hole, a slot, two lane strips, and my raised letters. Then I exported the STL and STEP files in millimeters, uploaded the images and BOM.csv to GitHub, and finished the README.
